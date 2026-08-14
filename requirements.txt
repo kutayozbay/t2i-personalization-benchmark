@@ -1,0 +1,42 @@
+# DreamBooth-Ext evaluation framework
+#
+# Install torch first, matched to your CUDA version:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# then:
+#   pip install -r requirements.txt
+#
+# Not every metric needs every package -- run_metrics.py imports each metric
+# lazily, so a missing optional dependency only breaks the metric that needs it.
+# See docs/METRICS.md for which package backs which metric.
+
+# ── Core (needed for anything) ───────────────────────────────────────────────
+numpy>=1.24
+pandas>=2.0
+Pillow>=10.0
+scipy>=1.11                 # Vendi Score eigenvalues
+tabulate>=0.9               # compute_apex.py --markdown
+
+# ── Metric models ────────────────────────────────────────────────────────────
+torch>=2.1
+torchvision>=0.16           # VGG19 for Style Loss
+transformers>=4.40          # CLIP (CLIP-I, CLIP-T, CMMD, Vendi), DINOv2, PickScore
+accelerate>=0.30
+image-reward>=1.5           # ImageReward
+lpips>=0.1.4                # LPIPS
+hpsv3                       # HPSv3; see https://github.com/MizzenAI/HPSv3
+
+# ── CFS only (scripts/compute_cfs.py) ────────────────────────────────────────
+# Needed to generate the paired base/adapter probe images.
+diffusers>=0.30
+peft>=0.11
+safetensors>=0.4
+# WaveFT adapters additionally need the Sparse_PEFT fork:
+#   git clone https://github.com/Bilican/Sparse_PEFT ~/Sparse_PEFT
+
+# ── Figures (scripts/plot_cfs_figure.py) ─────────────────────────────────────
+matplotlib>=3.7
+
+# ── CFS_VQA judge (scripts/qwen3vl_compose_eval.py) ──────────────────────────
+# Qwen3-VL needs a newer transformers than the diffusion backbones tolerate, so
+# install it in a SEPARATE environment -- do not add it here:
+#   pip install git+https://github.com/huggingface/transformers

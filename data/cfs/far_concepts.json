@@ -1,0 +1,302 @@
+[
+  {
+    "article": "an",
+    "concept": "elephant",
+    "context": "in a grassy savanna"
+  },
+  {
+    "article": "a",
+    "concept": "giraffe",
+    "context": "eating leaves from a tall tree"
+  },
+  {
+    "article": "a",
+    "concept": "penguin",
+    "context": "standing on ice"
+  },
+  {
+    "article": "a",
+    "concept": "dolphin",
+    "context": "leaping out of the ocean"
+  },
+  {
+    "article": "a",
+    "concept": "butterfly",
+    "context": "resting on a flower"
+  },
+  {
+    "article": "an",
+    "concept": "owl",
+    "context": "perched on a tree branch at night"
+  },
+  {
+    "article": "a",
+    "concept": "fox",
+    "context": "sitting in a snowy forest"
+  },
+  {
+    "article": "a",
+    "concept": "rabbit",
+    "context": "in a meadow"
+  },
+  {
+    "article": "an",
+    "concept": "octopus",
+    "context": "underwater on a coral reef"
+  },
+  {
+    "article": "a",
+    "concept": "snail",
+    "context": "on a wet leaf"
+  },
+  {
+    "article": "a",
+    "concept": "bicycle",
+    "context": "leaning against a brick wall"
+  },
+  {
+    "article": "a",
+    "concept": "motorcycle",
+    "context": "parked on a city street"
+  },
+  {
+    "article": "an",
+    "concept": "airplane",
+    "context": "flying through clear blue sky"
+  },
+  {
+    "article": "a",
+    "concept": "sailboat",
+    "context": "on calm open water"
+  },
+  {
+    "article": "a",
+    "concept": "train",
+    "context": "crossing a countryside bridge"
+  },
+  {
+    "article": "a",
+    "concept": "hot air balloon",
+    "context": "floating over a green valley"
+  },
+  {
+    "article": "a",
+    "concept": "tractor",
+    "context": "in a wheat field"
+  },
+  {
+    "article": "a",
+    "concept": "submarine",
+    "context": "underwater with ocean light filtering down"
+  },
+  {
+    "article": "a",
+    "concept": "mountain",
+    "context": "covered in snow at sunrise"
+  },
+  {
+    "article": "a",
+    "concept": "waterfall",
+    "context": "in a lush jungle"
+  },
+  {
+    "article": "a",
+    "concept": "forest",
+    "context": "with light filtering through the trees"
+  },
+  {
+    "article": "a",
+    "concept": "desert dune",
+    "context": "at golden hour"
+  },
+  {
+    "article": "a",
+    "concept": "cave",
+    "context": "with stalactites and a glowing interior"
+  },
+  {
+    "article": "a",
+    "concept": "coral reef",
+    "context": "with colorful fish swimming around it"
+  },
+  {
+    "article": "a",
+    "concept": "volcano",
+    "context": "erupting at night"
+  },
+  {
+    "article": "an",
+    "concept": "aurora borealis",
+    "context": "over a frozen lake"
+  },
+  {
+    "article": "a",
+    "concept": "pizza",
+    "context": "fresh out of a wood-fired oven"
+  },
+  {
+    "article": "a",
+    "concept": "plate of sushi",
+    "context": "on a wooden board"
+  },
+  {
+    "article": "a",
+    "concept": "hamburger",
+    "context": "with sesame bun and fresh toppings"
+  },
+  {
+    "article": "a",
+    "concept": "banana",
+    "context": "on a kitchen counter"
+  },
+  {
+    "article": "a",
+    "concept": "strawberry cake",
+    "context": "on a white cake stand"
+  },
+  {
+    "article": "a",
+    "concept": "serving of ramen noodles",
+    "context": "in a ceramic bowl with broth and toppings"
+  },
+  {
+    "article": "an",
+    "concept": "ice cream cone",
+    "context": "with two scoops on a sunny day"
+  },
+  {
+    "article": "a",
+    "concept": "croissant",
+    "context": "on a wooden breakfast board"
+  },
+  {
+    "article": "a",
+    "concept": "castle",
+    "context": "on a hilltop surrounded by fog"
+  },
+  {
+    "article": "a",
+    "concept": "lighthouse",
+    "context": "on a rocky coastline at dusk"
+  },
+  {
+    "article": "a",
+    "concept": "suspension bridge",
+    "context": "spanning a wide river"
+  },
+  {
+    "article": "a",
+    "concept": "windmill",
+    "context": "in a tulip field"
+  },
+  {
+    "article": "a",
+    "concept": "pagoda",
+    "context": "surrounded by cherry blossom trees"
+  },
+  {
+    "article": "a",
+    "concept": "stone arch bridge",
+    "context": "over a small stream"
+  },
+  {
+    "article": "a",
+    "concept": "guitar",
+    "context": "leaning against a vintage amplifier"
+  },
+  {
+    "article": "a",
+    "concept": "violin",
+    "context": "resting on sheet music"
+  },
+  {
+    "article": "a",
+    "concept": "grand piano",
+    "context": "in a concert hall"
+  },
+  {
+    "article": "a",
+    "concept": "drum kit",
+    "context": "on a stage with spotlights"
+  },
+  {
+    "article": "a",
+    "concept": "trumpet",
+    "context": "on a velvet case"
+  },
+  {
+    "article": "an",
+    "concept": "accordion",
+    "context": "resting on a wooden table"
+  },
+  {
+    "article": "a",
+    "concept": "telescope",
+    "context": "pointed at a starry night sky"
+  },
+  {
+    "article": "a",
+    "concept": "globe",
+    "context": "on a mahogany desk"
+  },
+  {
+    "article": "an",
+    "concept": "hourglass",
+    "context": "with golden sand"
+  },
+  {
+    "article": "an",
+    "concept": "umbrella",
+    "context": "open in the rain on a cobblestone street"
+  },
+  {
+    "article": "a",
+    "concept": "kite",
+    "context": "flying in a blue sky"
+  },
+  {
+    "article": "a",
+    "concept": "ladder",
+    "context": "leaning against a white wall"
+  },
+  {
+    "article": "a",
+    "concept": "fire hydrant",
+    "context": "on a city sidewalk"
+  },
+  {
+    "article": "a",
+    "concept": "traffic light",
+    "context": "on a rainy night"
+  },
+  {
+    "article": "a",
+    "concept": "cactus",
+    "context": "in a terracotta pot"
+  },
+  {
+    "article": "a",
+    "concept": "sunflower",
+    "context": "in a field at noon"
+  },
+  {
+    "article": "a",
+    "concept": "palm tree",
+    "context": "on a tropical beach"
+  },
+  {
+    "article": "a",
+    "concept": "mushroom",
+    "context": "growing on a mossy log"
+  },
+  {
+    "article": "a",
+    "concept": "maple leaf",
+    "context": "in autumn colors on the ground"
+  },
+  {
+    "article": "a",
+    "concept": "cherry blossom tree",
+    "context": "in full bloom"
+  }
+]

@@ -216,3 +216,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ── DreamBooth-Ext run artifacts ─────────────────────────────────────────────
+# Assembled dataset. data/new_objects/ IS tracked; data/subjects/ is where
+# get_dreambooth.sh copies it alongside the 30 fetched DreamBooth subjects,
+# which we must not redistribute -- keep it out of the repository.
+/data/subjects/
+/data/dreambooth/_download/
+
+# Adapter checkpoints and generated images
+/outputs*/
+/generations*/
+
+# Metric outputs, CFS probe images and caches, figures
+/results/
+/cfs_generations/
+/cfs_embed_cache/
+/figures/

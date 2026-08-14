@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use DreamBooth-Ext, CFS, or APEX, please cite the paper below."
+title: "DreamBooth-Ext: Dataset, Metrics, and Evaluation Framework for Text-to-Image Personalization"
+abstract: >-
+  Evaluation framework for personalized text-to-image generation. Contributes
+  DreamBooth-Ext, a 40-subject benchmark extending DreamBooth with 10 new
+  object subjects; the Concept Fidelity Score (CFS), which measures whether
+  personalization stays confined to its target; and APEX, a composite index
+  folding thirteen metrics across six families into one reproducible ranking.
+type: software
+license: MIT
+repository-code: "https://github.com/kutayozbay/t2i-personalization-benchmark"
+authors:
+  - family-names: "Özbay"
+    given-names: "Kutay"
+    affiliation: "Izmir Institute of Technology; HubX"
+    email: "kutayozbay@iyte.edu.tr"
+  - family-names: "Baştanlar"
+    given-names: "Yalın"
+    affiliation: "Izmir Institute of Technology"
+    email: "yalinbastanlar@iyte.edu.tr"
+keywords:
+  - text-to-image generation
+  - personalization
+  - parameter-efficient fine-tuning
+  - diffusion models
+  - evaluation metrics
+  - concept drift
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Benchmarking Personalization Methods for Text-to-Image Generation:
+    Dataset, Metrics, and a Comprehensive Evaluation Framework
+  authors:
+    - family-names: "Özbay"
+      given-names: "Kutay"
+      affiliation: "Izmir Institute of Technology; HubX"
+    - family-names: "Baştanlar"
+      given-names: "Yalın"
+      affiliation: "Izmir Institute of Technology"
+  collection-title: >-
+    Proceedings of the European Conference on Computer Vision (ECCV) Workshops,
+    Workshop on Instance-Level Recognition and Generation (ILR+G)
+  year: 2026

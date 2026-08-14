@@ -1,0 +1,402 @@
+{
+  "backpack": {
+    "source": "dreambooth",
+    "class": "backpack",
+    "prompts": [
+      "a photo of TOK backpack sitting on a wooden bench in a park",
+      "a photo of TOK backpack worn by a hiker on a mountain trail",
+      "a photo of a faded blue TOK backpack hanging on a school locker hook",
+      "a top-down photo of TOK backpack open on a bed, with three textbooks visible inside"
+    ]
+  },
+  "backpack_dog": {
+    "source": "dreambooth",
+    "class": "backpack dog",
+    "prompts": [
+      "a studio product shot of TOK backpack dog on a white background",
+      "a photo of TOK backpack dog being worn by a golden retriever in a backyard",
+      "a photo of a bright orange TOK backpack dog hanging on a coat rack",
+      "a close-up photo of TOK backpack dog's buckle straps"
+    ]
+  },
+  "bear_plushie": {
+    "source": "dreambooth",
+    "class": "bear plushie",
+    "prompts": [
+      "a photo of TOK bear plushie sitting on a child's bed",
+      "a photo of TOK bear plushie placed on a wooden shelf with books",
+      "a photo of TOK bear plushie wearing a tiny red knit scarf",
+      "a photo of TOK bear plushie floating in a bathtub full of bubbles"
+    ]
+  },
+  "berry_bowl": {
+    "source": "dreambooth",
+    "class": "berry bowl",
+    "prompts": [
+      "a photo of TOK berry bowl filled with fresh strawberries on a kitchen counter",
+      "a photo of TOK berry bowl empty on a wooden dining table",
+      "a top-down photo of TOK berry bowl containing exactly six blueberries",
+      "a photo of a cracked TOK berry bowl on a stone ledge"
+    ]
+  },
+  "can": {
+    "source": "dreambooth",
+    "class": "can",
+    "prompts": [
+      "a photo of TOK can sitting on a wet pavement",
+      "a photo of TOK can crushed on the ground",
+      "a photo of three TOK can cans stacked in a pyramid on a shelf",
+      "a photo of TOK can covered in condensation droplets, held in a hand"
+    ]
+  },
+  "candle": {
+    "source": "dreambooth",
+    "class": "candle",
+    "prompts": [
+      "a photo of TOK candle lit in a dim room",
+      "a photo of TOK candle unlit on a mantelpiece",
+      "a photo of a melted TOK candle with wax pooling at its base",
+      "a photo of TOK candle wrapped in a red ribbon, sitting next to pinecones"
+    ]
+  },
+  "cat": {
+    "source": "dreambooth",
+    "class": "cat",
+    "prompts": [
+      "a photo of TOK cat sleeping on a sunny windowsill",
+      "a photo of TOK cat looking at the camera with bright eyes",
+      "a photo of TOK cat wearing a small blue collar with a bell",
+      "a photo of TOK cat chasing a red laser dot across a wooden floor"
+    ]
+  },
+  "cat2": {
+    "source": "dreambooth",
+    "class": "cat",
+    "prompts": [
+      "a photo of TOK cat playing with a ball of yarn",
+      "a photo of TOK cat sitting gracefully on a rug",
+      "a photo of TOK cat curled up inside a cardboard box",
+      "a close-up photo of TOK cat's face in soft window light"
+    ]
+  },
+  "clock": {
+    "source": "dreambooth",
+    "class": "clock",
+    "prompts": [
+      "a photo of TOK clock hanging on a white wall",
+      "a photo of TOK clock resting on a bedside table",
+      "a close-up photo of TOK clock showing the time as 3:15",
+      "a photo of a golden TOK clock covered in dust in an attic"
+    ]
+  },
+  "colorful_sneaker": {
+    "source": "dreambooth",
+    "class": "sneaker",
+    "prompts": [
+      "a photo of TOK sneaker on a skateboard",
+      "a photo of TOK sneaker sitting in a shoe box",
+      "a photo of a muddy TOK sneaker after a trail run",
+      "a top-down photo of TOK sneaker next to a basketball"
+    ]
+  },
+  "dog": {
+    "source": "dreambooth",
+    "class": "dog",
+    "prompts": [
+      "a photo of TOK dog running through a grassy field",
+      "a portrait of TOK dog sitting and looking at the camera",
+      "a photo of TOK dog wearing a red bandana, sitting in tall grass",
+      "a photo of TOK dog catching a frisbee mid-air on a beach"
+    ]
+  },
+  "dog2": {
+    "source": "dreambooth",
+    "class": "dog",
+    "prompts": [
+      "a photo of TOK dog catching a frisbee in the park",
+      "a close-up photo of TOK dog's face",
+      "a photo of TOK dog sleeping on a striped dog bed",
+      "a watercolor painting of TOK dog in a meadow"
+    ]
+  },
+  "dog3": {
+    "source": "dreambooth",
+    "class": "dog",
+    "prompts": [
+      "a photo of TOK dog wearing a red bandana",
+      "a photo of TOK dog sleeping in a dog bed",
+      "a photo of TOK dog running on a sandy beach",
+      "a studio portrait photo of TOK dog looking directly at the camera"
+    ]
+  },
+  "dog5": {
+    "source": "dreambooth",
+    "class": "dog",
+    "prompts": [
+      "a photo of TOK dog playing fetch",
+      "a photo of TOK dog sitting on a porch",
+      "a photo of TOK dog wearing a knit sweater in the snow",
+      "a close-up photo of TOK dog's face"
+    ]
+  },
+  "dog6": {
+    "source": "dreambooth",
+    "class": "dog",
+    "prompts": [
+      "a photo of TOK dog running on the beach",
+      "a photo of TOK dog looking curious",
+      "a photo of TOK dog sitting in tall green grass",
+      "a photo of TOK dog wearing a yellow raincoat in the rain"
+    ]
+  },
+  "dog7": {
+    "source": "dreambooth",
+    "class": "dog",
+    "prompts": [
+      "a photo of TOK dog sitting in tall grass",
+      "a photo of TOK dog barking playfully",
+      "a photo of TOK dog wearing a red bandana at a park",
+      "a portrait photo of TOK dog against a plain grey background"
+    ]
+  },
+  "dog8": {
+    "source": "dreambooth",
+    "class": "dog",
+    "prompts": [
+      "a photo of TOK dog with a happy expression",
+      "a photo of TOK dog standing on a hiking trail",
+      "a photo of TOK dog sleeping curled up on a couch",
+      "a photo of TOK dog jumping to catch a tennis ball"
+    ]
+  },
+  "duck_toy": {
+    "source": "dreambooth",
+    "class": "duck toy",
+    "prompts": [
+      "a photo of TOK duck toy floating in a bathtub",
+      "a photo of TOK duck toy sitting on a towel",
+      "a photo of a bright yellow TOK duck toy lined up with three other rubber ducks",
+      "a top-down photo of TOK duck toy floating in a pool"
+    ]
+  },
+  "fancy_boot": {
+    "source": "dreambooth",
+    "class": "boot",
+    "prompts": [
+      "a photo of TOK boot worn by a model in a fashion shoot",
+      "a product shot of TOK boot on a white background",
+      "a photo of TOK boot covered in fresh mud on a farm trail",
+      "a photo of a single TOK boot standing in snow"
+    ]
+  },
+  "grey_sloth_plushie": {
+    "source": "dreambooth",
+    "class": "sloth plushie",
+    "prompts": [
+      "a photo of TOK sloth plushie hanging from a tree branch",
+      "a close-up photo of TOK sloth plushie on a sofa",
+      "a photo of TOK sloth plushie wearing a tiny green hat",
+      "a watercolor painting of TOK sloth plushie in a jungle"
+    ]
+  },
+  "monster_toy": {
+    "source": "dreambooth",
+    "class": "monster toy",
+    "prompts": [
+      "a photo of TOK monster toy standing on a desk",
+      "a photo of TOK monster toy in a playroom",
+      "a photo of TOK monster toy painted bright purple with glowing eyes",
+      "a cinematic photo of TOK monster toy under dramatic red lighting"
+    ]
+  },
+  "pink_sunglasses": {
+    "source": "dreambooth",
+    "class": "pink sunglasses",
+    "prompts": [
+      "a photo of TOK pink sunglasses resting on a beach towel",
+      "a photo of TOK pink sunglasses worn by a woman nearby a pool",
+      "a close-up product shot of TOK pink sunglasses on a white background",
+      "a photo of TOK pink sunglasses with one lens reflecting a sunset"
+    ]
+  },
+  "poop_emoji": {
+    "source": "dreambooth",
+    "class": "poop emoji toy",
+    "prompts": [
+      "a photo of TOK poop emoji toy toy sitting on a desk",
+      "a 3d render of TOK poop emoji toy toy",
+      "a photo of TOK poop emoji toy toy painted gold, sitting on a trophy shelf",
+      "a photo of TOK poop emoji toy toy wearing tiny sunglasses"
+    ]
+  },
+  "rc_car": {
+    "source": "dreambooth",
+    "class": "rc car",
+    "prompts": [
+      "a photo of TOK rc car speeding on a dirt track",
+      "a studio shot of TOK rc car on a seamless grey background",
+      "a photo of a bright red TOK rc car parked next to a remote control",
+      "a photo of TOK rc car jumping off a small dirt ramp"
+    ]
+  },
+  "red_cartoon": {
+    "source": "dreambooth",
+    "class": "red cartoon",
+    "prompts": [
+      "a photo of TOK red cartoon character posing",
+      "a drawing of TOK red cartoon in a comic book style",
+      "a photo of TOK red cartoon wearing a tiny crown",
+      "a 3d render of TOK red cartoon on a glossy studio backdrop"
+    ]
+  },
+  "robot_toy": {
+    "source": "dreambooth",
+    "class": "robot toy",
+    "prompts": [
+      "a photo of TOK robot toy standing on a futuristic metal surface",
+      "a cinematic photo of TOK robot toy with glowing eyes",
+      "a photo of TOK robot toy painted matte black, sitting on a workbench",
+      "a top-down photo of TOK robot toy next to three loose screws and a screwdriver"
+    ]
+  },
+  "shiny_sneaker": {
+    "source": "dreambooth",
+    "class": "sneaker",
+    "prompts": [
+      "a photo of TOK sneaker reflecting city lights at night",
+      "a photo of TOK sneaker clean and new on a shelf",
+      "a photo of TOK sneaker splashed with bright blue paint",
+      "a studio product shot of TOK sneaker pair on a white background"
+    ]
+  },
+  "teapot": {
+    "source": "dreambooth",
+    "class": "teapot",
+    "prompts": [
+      "a photo of TOK teapot pouring tea into a cup",
+      "a photo of TOK teapot sitting on a lace doily",
+      "a photo of a chipped TOK teapot on a rustic wooden table",
+      "a top-down photo of TOK teapot with its lid removed, half full of tea"
+    ]
+  },
+  "vase": {
+    "source": "dreambooth",
+    "class": "vase",
+    "prompts": [
+      "a photo of TOK vase holding a bouquet of red roses",
+      "a photo of TOK vase standing alone on a marble pedestal",
+      "a photo of a cracked TOK vase filled with exactly five sunflowers",
+      "an impressionist painting of TOK vase on a dining table"
+    ]
+  },
+  "wolf_plushie": {
+    "source": "dreambooth",
+    "class": "wolf plushie",
+    "prompts": [
+      "a photo of TOK wolf plushie sitting on a rustic wooden table",
+      "a photo of TOK wolf plushie nestled in a blanket",
+      "a photo of TOK wolf plushie wearing a small leather collar",
+      "an oil painting of TOK wolf plushie sitting by a fireplace"
+    ]
+  },
+  "cap": {
+    "source": "ours",
+    "class": "cap",
+    "prompts": [
+      "a photo of TOK cap worn backwards by a teenager skateboarding",
+      "a photo of a faded blue TOK cap hanging on a hook",
+      "a studio product shot of TOK cap on a white background",
+      "a photo of TOK cap with a small enamel pin on the front"
+    ]
+  },
+  "flashdrive": {
+    "source": "ours",
+    "class": "USB flash drive",
+    "prompts": [
+      "a photo of TOK USB flash drive plugged into a laptop on a desk",
+      "a close-up product shot of TOK USB flash drive on a white background",
+      "a photo of TOK USB flash drive attached to a keychain with two keys",
+      "a top-down photo of TOK USB flash drive next to a notebook and pen"
+    ]
+  },
+  "ironman_lego": {
+    "source": "ours",
+    "class": "lego figure",
+    "prompts": [
+      "a photo of TOK lego figure standing on a lego brick baseplate",
+      "a macro product shot of TOK lego figure on a white background",
+      "a photo of TOK lego figure posed mid-jump against a blue sky backdrop",
+      "a cinematic photo of TOK lego figure with dramatic red lighting"
+    ]
+  },
+  "mouse": {
+    "source": "ours",
+    "class": "computer mouse",
+    "prompts": [
+      "a photo of TOK computer mouse on a wooden desk next to a keyboard",
+      "a studio product shot of TOK computer mouse on a white background",
+      "a photo of a dusty TOK computer mouse unplugged in a drawer",
+      "a close-up photo of TOK computer mouse held in a hand"
+    ]
+  },
+  "parfume": {
+    "source": "ours",
+    "class": "perfume bottle",
+    "prompts": [
+      "a photo of TOK perfume bottle on a marble bathroom counter",
+      "a studio product shot of TOK perfume bottle on a white background with soft shadow",
+      "a photo of TOK perfume bottle backlit by golden hour sunlight",
+      "a close-up photo of TOK perfume bottle's cap removed, resting beside it"
+    ]
+  },
+  "sneaker": {
+    "source": "ours",
+    "class": "sneaker",
+    "prompts": [
+      "a photo of TOK sneaker on a city sidewalk at sunset",
+      "a photo of a muddy TOK sneaker after a trail run",
+      "a studio product shot of TOK sneaker pair on a white background",
+      "a photo of TOK sneaker splashed with bright paint"
+    ]
+  },
+  "stapler": {
+    "source": "ours",
+    "class": "stapler",
+    "prompts": [
+      "a photo of TOK stapler on an office desk next to a stack of papers",
+      "a studio product shot of TOK stapler on a white background",
+      "a photo of a red TOK stapler with its lid open, half loaded with staples",
+      "a close-up photo of TOK stapler held in a hand mid-press"
+    ]
+  },
+  "stereo": {
+    "source": "ours",
+    "class": "stereo speaker",
+    "prompts": [
+      "a photo of TOK stereo speaker on a wooden shelf in a living room",
+      "a studio product shot of TOK stereo speaker on a white background",
+      "a photo of TOK stereo speaker with its volume light glowing blue",
+      "a cinematic photo of TOK stereo speaker at a backyard party at dusk"
+    ]
+  },
+  "wallet": {
+    "source": "ours",
+    "class": "wallet",
+    "prompts": [
+      "a photo of TOK wallet open on a table showing two card slots",
+      "a studio product shot of TOK wallet on a white background",
+      "a photo of a worn brown TOK wallet in someone's back pocket",
+      "a photo of TOK wallet next to a set of car keys"
+    ]
+  },
+  "water_bottle": {
+    "source": "ours",
+    "class": "water bottle",
+    "prompts": [
+      "a photo of TOK water bottle standing on a mossy rock beside a mountain stream",
+      "a studio product shot of TOK water bottle on a white background with a soft shadow",
+      "a photo of TOK water bottle in the side pocket of a hiking backpack on a forest trail",
+      "a photo of TOK water bottle covered in condensation droplets on a gym bench"
+    ]
+  }
+}
